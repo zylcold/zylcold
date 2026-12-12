@@ -73,7 +73,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-zylcold-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zylcold)
-[![小红书](https://img.shields.io/badge/小红书-@OpenClaw%20又挂了？-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/102624846)
+[![小红书](https://img.shields.io/badge/勇者能力有限-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/102624846)
 [![App Store](https://img.shields.io/badge/App%20Store-格物%20·%20照片回顾%20·%20双键-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://zylcold.github.io/gewu-site/)
 
 </div>
