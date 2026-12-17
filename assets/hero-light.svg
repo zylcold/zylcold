@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">从一个键到一座山 — 双键、见山、格物</title>
+  <desc id="hero-desc">工作台三联画：左侧双键按下 U 与 J 亮起候选「山」，中间见山山脊延展与明月升起，右侧格物取景框定格成物品卡。</desc>
+  <defs>
+    <linearGradient id="wb-bg-light" x1="0" y1="0" x2="880" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#F3EFE8"/>
+    </linearGradient>
+    <linearGradient id="mtn-grad-light" x1="0" y1="60" x2="0" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#64748B" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      @keyframes keyPressU {
+        0%, 100% { transform: translateY(0px); }
+        18% { transform: translateY(3px); }
+        36% { transform: translateY(0px); }
+      }
+      @keyframes keyPressJ {
+        0%, 28% { transform: translateY(0px); }
+        48% { transform: translateY(3px); }
+        68%, 100% { transform: translateY(0px); }
+      }
+      @keyframes candGlow {
+        0%, 40% { opacity: 0.45; transform: scale(0.96); }
+        75%, 100% { opacity: 1; transform: scale(1); }
+      }
+      @keyframes bridgeTrace {
+        0%, 35% { stroke-dashoffset: 110; opacity: 0.4; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes moonRise {
+        0%, 25% { transform: translateY(8px); opacity: 0.65; }
+        100% { transform: translateY(0px); opacity: 1; }
+      }
+      @keyframes ridgeSettle {
+        0%, 20% { opacity: 0.72; }
+        100% { opacity: 1; }
+      }
+      @keyframes frameSnap {
+        0%, 55% { transform: scale(1.04); opacity: 0.65; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+      @keyframes badgePop {
+        0%, 68% { transform: scale(0.85); opacity: 0.4; }
+        88% { transform: scale(1.06); opacity: 1; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+
+      .key-u { animation: keyPressU 0.9s ease-out 0s 1 forwards; }
+      .key-j { animation: keyPressJ 0.9s ease-out 0s 1 forwards; }
+      .cand-shan {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: candGlow 0.9s ease-out 0.1s 1 forwards;
+      }
+      .bridge-line {
+        stroke-dasharray: 110;
+        stroke-dashoffset: 0;
+        animation: bridgeTrace 1.1s ease-out 0.65s 1 forwards;
+      }
+      .moon-group {
+        animation: moonRise 1.1s ease-out 0.75s 1 forwards;
+      }
+      .ridge-group {
+        animation: ridgeSettle 1.0s ease-out 0.75s 1 forwards;
+      }
+      .vf-group {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: frameSnap 0.9s ease-out 1.55s 1 forwards;
+      }
+      .check-badge {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: badgePop 0.8s ease-out 1.75s 1 forwards;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .key-u, .key-j, .cand-shan, .bridge-line, .moon-group, .ridge-group, .vf-group, .check-badge {
+          animation: none !important;
+          transform: none !important;
+          opacity: 1 !important;
+          stroke-dashoffset: 0 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Workbench Frame -->
+  <rect x="0.5" y="0.5" width="879" height="219" rx="16" fill="url(#wb-bg-light)" stroke="#E2DDD4"/>
+
+  <!-- Stage 1: 双键 (DualKey) -->
+  <g id="stage-dualkey">
+    <rect x="20" y="20" width="260" height="180" rx="12" fill="#FFFFFF" stroke="#E6E1D8"/>
+    <text x="36" y="42" class="sans" font-size="11" font-weight="600" fill="#64748B">01 · 双键</text>
+
+    <!-- Candidate Bar -->
+    <g transform="translate(36, 56)">
+      <rect x="0" y="0" width="228" height="32" rx="8" fill="#F1F5F9"/>
+      <g class="cand-shan">
+        <rect x="4" y="4" width="44" height="24" rx="6" fill="#1E293B"/>
+        <text x="26" y="20" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#FFFFFF">山</text>
+      </g>
+      <text x="72" y="20" text-anchor="middle" class="sans" font-size="12" fill="#64748B">闪</text>
+      <text x="104" y="20" text-anchor="middle" class="sans" font-size="12" fill="#64748B">善</text>
+      <text x="136" y="20" text-anchor="middle" class="sans" font-size="12" fill="#64748B">杉</text>
+      <text x="210" y="20" text-anchor="end" class="mono" font-size="11" fill="#2563EB">uj</text>
+    </g>
+
+    <!-- Keycap U (sh) -->
+    <g transform="translate(64, 106)">
+      <rect x="0" y="4" width="68" height="68" rx="12" fill="#D6D0C4"/>
+      <g class="key-u">
+        <rect x="0" y="0" width="68" height="64" rx="12" fill="#FFFFFF" stroke="#CFC9BC" stroke-width="1.2"/>
+        <text x="34" y="32" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#1E293B">U</text>
+        <text x="34" y="50" text-anchor="middle" class="mono" font-size="11" fill="#2563EB">sh</text>
+      </g>
+    </g>
+
+    <!-- Keycap J (an) -->
+    <g transform="translate(152, 106)">
+      <rect x="0" y="4" width="68" height="68" rx="12" fill="#D6D0C4"/>
+      <g class="key-j">
+        <rect x="0" y="0" width="68" height="64" rx="12" fill="#FFFFFF" stroke="#CFC9BC" stroke-width="1.2"/>
+        <text x="34" y="32" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#1E293B">J</text>
+        <text x="34" y="50" text-anchor="middle" class="mono" font-size="11" fill="#2563EB">an</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <path d="M 280 110 C 292 110, 298 110, 310 110" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path class="bridge-line" d="M 264 72 C 292 72, 296 132, 326 132" fill="none" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Stage 2: 见山 (Jianshan) -->
+  <g id="stage-jianshan">
+    <rect x="310" y="20" width="260" height="180" rx="12" fill="#FFFFFF" stroke="#E6E1D8"/>
+    <text x="326" y="42" class="sans" font-size="11" font-weight="600" fill="#64748B">02 · 见山</text>
+
+    <!-- Moon -->
+    <g class="moon-group">
+      <circle cx="508" cy="70" r="22" fill="rgba(245, 158, 11, 0.18)"/>
+      <circle cx="508" cy="70" r="12" fill="#F59E0B"/>
+    </g>
+
+    <!-- Ink Mountains -->
+    <g class="ridge-group">
+      <path d="M 326 174 L 368 116 L 404 144 L 444 96 L 486 140 L 522 118 L 554 174 Z" fill="#CBD5E1" opacity="0.7"/>
+      <path d="M 326 174 L 386 128 L 424 148 L 464 88 L 506 142 L 554 174 Z" fill="url(#mtn-grad-light)"/>
+      <path d="M 326 174 Q 374 134 404 146 Q 438 110 464 88 Q 492 126 520 144 Q 538 156 554 174" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M 570 110 C 582 110, 588 110, 600 110" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <!-- Stage 3: 格物 (Gewu) -->
+  <g id="stage-gewu">
+    <rect x="600" y="20" width="260" height="180" rx="12" fill="#FFFFFF" stroke="#E6E1D8"/>
+    <text x="616" y="42" class="sans" font-size="11" font-weight="600" fill="#64748B">03 · 格物</text>
+
+    <!-- Item Card -->
+    <rect x="632" y="56" width="196" height="126" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+
+    <!-- Sample Item (Ceramic Cup) -->
+    <g transform="translate(698, 76)">
+      <path d="M 12 18 L 52 18 L 48 56 C 47.5 60 44 62 40 62 L 24 62 C 20 62 16.5 60 16 56 Z" fill="#E2E8F0" stroke="#475569" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 51 25 C 60 25 60 44 50 44" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 24 8 Q 27 2 24 -2 M 34 6 Q 37 0 34 -4" fill="none" stroke="#64748B" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/>
+    </g>
+
+    <!-- Viewfinder Corners -->
+    <g class="vf-group" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 678 80 L 678 68 L 690 68"/>
+      <path d="M 770 68 L 782 68 L 782 80"/>
+      <path d="M 678 134 L 678 146 L 690 146"/>
+      <path d="M 770 146 L 782 146 L 782 134"/>
+    </g>
+
+    <!-- Status Pill inside Item Card -->
+    <rect x="676" y="154" width="108" height="20" rx="10" fill="#DCFCE7"/>
+    <text x="730" y="168" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#15803D">书桌 · 状态正常</text>
+
+    <!-- Checkmark Badge -->
+    <g transform="translate(772, 60)">
+      <g class="check-badge">
+        <circle cx="10" cy="10" r="10" fill="#16A34A"/>
+        <path d="M 5.5 10.2 L 8.7 13.2 L 14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
