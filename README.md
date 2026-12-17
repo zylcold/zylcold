@@ -1,87 +1,85 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1ED760,50:8F5CFF,100:1a1a2e&height=180&section=header&text=zylcold&fontSize=48&fontAlignY=34&fontColor=ffffff&animation=fadeIn&fontAlign=center" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="从一个键到一座山：双键按下键帽亮起「山」，见山山脊延展明月升起，格物取景框定格成物品卡" src="./assets/hero-light.svg" width="100%" />
+</picture>
 
-# 👋 我是云龙
+# 你好，我是云龙
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=iOS+Engineer+🍎;Indie+Developer+🌙;AI+Agent+Builder+🤖;Swift+·+SwiftUI+·+Cloudflare&font=Fira+Code&center=true&width=560&height=110&color=1ED760&vCenter=true&size=21&pause=1200)](https://git.io/typing-svg)
-
-**iOS 工程师（白天）· 独立开发者（晚上）· 折腾 Agent** · 🇨🇳 China
+白天做 iOS，晚上独立开发、折腾 Agent。
 
 </div>
 
-## 🧑‍💻 关于我
+## 最近在做
 
-白天 iOS 公司社畜，晚上独立开发、折腾 Agent——正在用 agent 开发 agent。
+### 双键 · DualKey
 
-- 🍎 三款 App 上架 App Store：**格物**（物品收纳 · 端侧 AI 识别）、**照片回顾**（旅行照片地图）、**双键**（双拼输入法练习 + 离线系统键盘）
-- 🤖 Agent 工程：OpenClaw 全家桶、DriftBuild 远程构建、owl-skills、自建 9router 模型路由
-- ⚡ 全栈：Cloudflare Workers · TypeScript · Python
-- 🔧 XcodeGen / Fastlane / Xcode Cloud / App Store Connect 自动化
+在 iPhone 上离线打字，键位提示帮你边打边学双拼；以系统键盘为主，练习为辅。
 
-## 🐍 贡献贪吃蛇
+- [产品主页](https://zylcold.github.io/dualkey-site/) · [App Store](https://apps.apple.com/cn/app/id6803302251) · [公开产品资料](https://github.com/zylcold/dualkey-site)
+
+<img src="./assets/preview-dualkey.webp" alt="双键键盘界面局部预览：候选栏与双拼键位提示" width="380" />
+
+### 见山
+
+选一句诗，看山水铺开，跟着月亮呼吸，把水墨诗境带进日常冥想。
+
+- [产品主页](https://zylcold.github.io/jianshan-site/) · [App Store](https://apps.apple.com/cn/app/id6820524973) · [公开素材说明](https://github.com/zylcold/jianshan-site)
+
+<img src="./assets/preview-jianshan.webp" alt="见山诗境界面预览：水墨山脊与亭台画面" width="420" />
+
+### 格物
+
+拍照识别物品，记住它放在哪、还有多少、什么时候过期。
+
+- [产品主页](https://zylcold.github.io/gewu-site/) · [App Store](https://apps.apple.com/cn/app/id6767812285) · [公开产品资料](https://github.com/zylcold/gewu-site)
+
+<img src="./assets/preview-gewu.webp" alt="格物拍照识别物品预览：框选桌面物品并确认入库" width="380" />
+
+### 更多作品
+
+- **照片回顾**：把旅行照片按拍摄位置标记在地图上，串联轨迹与回忆。— [产品主页](https://zylcold.github.io/travelsmap-site/) · [公开产品资料](https://github.com/zylcold/travelsmap-site)
+- **一起旅行**：旅行手帐与同伴协作记录。— [使用帮助](https://zylcold.github.io/together-site/) · [公开资料](https://github.com/zylcold/together-site)
+
+## 做 App 时顺手造的工具
+
+- **[Real Device Hub](https://github.com/zylcold/Real-Device-Hub)**：在浏览器里同时查看多台已启动的 iOS 模拟器实时画面，按真实屏幕比例排列、自由调整大小。
+- **[XcodeBar](https://github.com/zylcold/XcodeBar)**：macOS 菜单栏小工具，快速扫描、找到并打开本地 Apple 开发项目与 Git worktree。
+- **[OpenClaw Observatory](https://github.com/zylcold/openclaw-observatory)**：本地优先的 OpenClaw 可观测平台，回放 Agent 执行、模型调用与工具调用时间线。
+
+<details>
+<summary>早期作品与实验</summary>
+
+- **[DriftBuild](https://github.com/zylcold/DriftBuild)**：局域网内的 Swift iOS 模拟器远程构建工具链。
+- **[BlindWatermark](https://github.com/zylcold/BlindWatermark)**：iOS 屏幕级盲水印，在界面上叠加低幅度色度扰动。
+- **[地下城：迷踪](https://github.com/zylcold/dungeon-mizong-game)**：移动端优先的轻量 Roguelike 迷宫探索网页游戏。
+
+</details>
+
+## 技术与 GitHub 统计
+
+平时主力写 Swift / SwiftUI，折腾全栈和 Agent 时会用到 TypeScript、Python 和 Cloudflare Workers。
+
+<div align="center">
+
+<img src="./assets/github-activity.svg" alt="GitHub 公开仓库活跃度快照" width="420" />
+<img src="./assets/primary-languages.svg" alt="原创公开仓库主要语言分布" width="420" />
+
+*本地自托管统计卡片（由 GitHub Actions 定期更新），不依赖外部统计服务。*
+
+</div>
+
+## 找到我
+
+- GitHub：[zylcold](https://github.com/zylcold)
+- 小红书：[勇者能力有限](https://www.xiaohongshu.com/user/profile/102624846)
+
+## 贡献足迹
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zylcold/zylcold/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zylcold/zylcold/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/zylcold/zylcold/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub 贡献网格贪吃蛇" src="https://raw.githubusercontent.com/zylcold/zylcold/output/github-contribution-grid-snake.svg" />
 </picture>
-
-## 🛠️ 技术栈
-
-<div align="center">
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=swift,ts,nodejs,python,cloudflare,git,github,sqlite,vscode,figma&theme=dark" alt="tech stack icons" /></a>
-
-</div>
-
-## 📊 GitHub 数据
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=zylcold&theme=tokyonight&hide_border=true&date_format=%5BY.%5Dn.j" alt="GitHub streak" width="72%" />
-
-<img src="./assets/github-activity.svg" alt="GitHub activity snapshot" width="49%" />
-<img src="./assets/primary-languages.svg" alt="Primary language distribution" width="49%" />
-
-*自托管统计（GitHub Actions 每日生成），私有仓库贡献不完全计入。*
-
-</div>
-
-## 🚀 产品与开源
-
-### 🍎 App Store
-
-| App | 一句话 | 官网 |
-|-----|--------|------|
-| **格物** | 本地优先的物品收纳管理，端侧 AI 识别，iCloud 家庭共享 | [官网](https://zylcold.github.io/gewu-site/) |
-| **照片回顾** | 旅行照片地图，轨迹与回忆 | [官网](https://zylcold.github.io/travelsmap-site/) |
-| **双键** | 双拼输入法练习与离线系统键盘（小鹤/微软/搜狗） | [官网](https://zylcold.github.io/dualkey-site/) |
-
-### 📦 开源项目
-
-| 项目 | 分类 | 说明 |
-|------|------|------|
-| [XcodeBar](https://github.com/zylcold/XcodeBar) | 开发工具 | macOS 菜单栏 Xcode 构建监控 |
-| [DriftBuild](https://github.com/zylcold/DriftBuild) | 开发工具 | Swift 远程构建工具链 |
-| [openclaw-observatory](https://github.com/zylcold/openclaw-observatory) | Agent 基建 | OpenClaw 本地可观测性平台 |
-| [BlindWatermark](https://github.com/zylcold/BlindWatermark) | iOS | 屏幕级盲水印 |
-| [dungeon-mizong-game](https://github.com/zylcold/dungeon-mizong-game) | 玩具 | 迷踪 · Roguelike 网页游戏 |
-
-## 🔗 找到我
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-zylcold-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zylcold)
-[![小红书](https://img.shields.io/badge/勇者能力有限-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/102624846)
-[![App Store](https://img.shields.io/badge/App%20Store-格物%20·%20照片回顾%20·%20双键-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://zylcold.github.io/gewu-site/)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:8F5CFF,100:1ED760&height=120&section=footer" width="100%" />
-
-*⚡ Powered by SwiftUI & AI Agents*
-
-</div>
